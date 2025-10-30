@@ -1,73 +1,51 @@
-# Welcome to your Lovable project
+🧠 Phish Aura Detector
+🔍 About
 
-## Project info
+Phish Aura Detector is a web-based phishing detection tool that helps users analyze and identify potentially malicious URLs.
+Built using React, TypeScript, and TailwindCSS, it provides a fast, modern, and user-friendly interface for real-time phishing analysis.
 
-**URL**: https://lovable.dev/projects/b1b5993c-3a87-45fb-b525-aa3f31dd0cf1
+🚀 Features
 
-## How can I edit this code?
+🛡️ Detects suspicious or phishing URLs
 
-There are several ways of editing your application.
+⚡ Fast and responsive UI built with Vite + React
 
-**Use Lovable**
+🎨 Styled using TailwindCSS
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/b1b5993c-3a87-45fb-b525-aa3f31dd0cf1) and start prompting.
+☁️ Secure Supabase integration for data handling
 
-Changes made via Lovable will be committed automatically to this repo.
+🔧 Easy to deploy on Netlify, Vercel, or GitHub Pages
 
-**Use your preferred IDE**
+🧩 Tech Stack
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Frontend: React + TypeScript + Vite
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Styling: TailwindCSS
 
-Follow these steps:
+Backend / Auth: Supabase
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+Package Manager: npm
+git clone https://github.com/md7187-netshield/phish-aura.git
+cd phish-aura
+npm install
 npm run dev
-```
+http://localhost:8080/
+npm run build
+🌍 Deployment
 
-**Edit a file directly in GitHub**
+You can host your app on:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Vercel → https://vercel.com/
 
-**Use GitHub Codespaces**
+Netlify → https://www.netlify.com/
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+GitHub Pages → using npm run build + gh-pages
+🧑‍💻 Author
 
-## What technologies are used for this project?
+MD7187-NetShield
 
-This project is built with:
+GitHub: @md7187-netshield
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+⚖️ License
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/b1b5993c-3a87-45fb-b525-aa3f31dd0cf1) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This project is licensed under the MIT License — feel free to modify and use it.
