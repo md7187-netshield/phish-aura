@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Light mode (cyberpunk light variant) */
+    --background: 210 40% 98%;
+    --foreground: 220 90% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 90% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 90% 10%;
+
+    --primary: 195 100% 50%;
+    --primary-foreground: 220 90% 10%;
+
+    --secondary: 280 100% 70%;
+    --secondary-foreground: 220 90% 10%;
+
+    --muted: 210 40% 92%;
+    --muted-foreground: 220 30% 40%;
+
+    --accent: 165 100% 50%;
+    --accent-foreground: 220 90% 10%;
+
+    --destructive: 350 100% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 85%;
+    --input: 220 20% 90%;
+    --ring: 195 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Cyberpunk specific colors */
+    --neon-cyan: 195 100% 50%;
+    --neon-blue: 220 100% 60%;
+    --neon-magenta: 320 100% 60%;
+    --neon-green: 165 100% 50%;
+    --danger-red: 350 100% 60%;
+
+    /* Glassmorphism */
+    --glass-bg: 0 0% 100% / 0.1;
+    --glass-border: 195 100% 50% / 0.2;
+
+    /* Shadows and glows */
+    --glow-cyan: 0 0 20px hsl(195 100% 50% / 0.5);
+    --glow-danger: 0 0 20px hsl(350 100% 60% / 0.5);
+    --glow-success: 0 0 20px hsl(165 100% 50% / 0.5);
+  }
+
+  .dark {
+    /* Dark mode (primary cyberpunk theme) */
+    --background: 220 90% 4%;
+    --foreground: 195 100% 95%;
+
+    --card: 220 80% 8%;
+    --card-foreground: 195 100% 95%;
+
+    --popover: 220 80% 8%;
+    --popover-foreground: 195 100% 95%;
+
+    --primary: 195 100% 50%;
+    --primary-foreground: 220 90% 4%;
+
+    --secondary: 280 100% 70%;
+    --secondary-foreground: 220 90% 4%;
+
+    --muted: 220 60% 15%;
+    --muted-foreground: 195 60% 70%;
+
+    --accent: 165 100% 50%;
+    --accent-foreground: 220 90% 4%;
+
+    --destructive: 350 100% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 60% 20%;
+    --input: 220 60% 15%;
+    --ring: 195 100% 50%;
+
+    /* Cyberpunk specific colors */
+    --neon-cyan: 195 100% 50%;
+    --neon-blue: 220 100% 60%;
+    --neon-magenta: 320 100% 60%;
+    --neon-green: 165 100% 50%;
+    --danger-red: 350 100% 60%;
+
+    /* Glassmorphism */
+    --glass-bg: 0 0% 100% / 0.05;
+    --glass-border: 195 100% 50% / 0.2;
+
+    /* Shadows and glows */
+    --glow-cyan: 0 0 30px hsl(195 100% 50% / 0.6);
+    --glow-danger: 0 0 30px hsl(350 100% 60% / 0.6);
+    --glow-success: 0 0 30px hsl(165 100% 50% / 0.6);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
